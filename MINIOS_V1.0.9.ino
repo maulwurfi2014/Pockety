@@ -65,7 +65,7 @@
 
 // ========================= AI PROVIDERS =========================
 // OpenAI Responses API. Embedded key (keep firmware private).
-#define OPENAI_API_KEY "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"
+#define OPENAI_API_KEY "YOUR_API_KEY"
 #define OPENAI_API_HOST "api.openai.com"
 #define OPENAI_API_PATH "/v1/responses"
 #define OPENAI_MODEL "gpt-4.1-mini"
